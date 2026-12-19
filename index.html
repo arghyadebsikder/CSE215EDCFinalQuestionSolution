@@ -97,9 +97,118 @@ dialog::backdrop{background:#0c1235bf}body:has(dialog[open]){overflow:hidden}
 @media(max-width:600px){.basics summary{display:grid;grid-template-columns:auto 1fr;gap:0 7px;padding:7px 9px}.basics summary span{grid-column:2;font-size:12px}}
 @media print{.basics:not([open]){display:none}}
 @media(max-width:389px){.hero h1{font-size:8.6vw}.ph h2{font-size:5.5vw}.tools select{padding-right:19px}.drop svg{right:2px}}
+
+@media screen {
+ .mobile-tools,.phone-title,.phone-label,.phone-name{display:none}
+}
+@media print{.mobile-tools,.phone-title,.phone-label,.phone-name{display:none!important}}
+</style><style id="phone-styles" media="screen and (max-width:600px), screen and (max-width:950px) and (any-pointer:coarse), screen and (max-width:1180px) and (any-pointer:coarse) and (orientation:portrait)">@media screen {
+ :root{scroll-padding-top:var(--bar-height,78px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ body{font-size:17px;line-height:1.65;zoom:var(--reading-scale,1)}
+ .wrap{padding-inline:16px;max-width:700px}
+ .top{padding:27px 0 25px}
+ .scope{display:none}.kicker .course{font-size:11px;letter-spacing:.3px;line-height:1.3;text-transform:none;font-weight:600}.kicker{white-space:nowrap}.kicker .course{white-space:normal}.kicker i{flex:none}
+ .kicker{gap:9px;font-size:12px;letter-spacing:1.3px}
+ .hero h1{font-size:35px;letter-spacing:-.9px;line-height:1.12;margin:15px 0 12px;text-wrap:balance}
+ .hero p{font-size:16px;line-height:1.58;max-width:100%}
+ .chips{grid-template-columns:repeat(6,minmax(0,1fr));gap:11px 10px;margin-top:23px}
+ .chip{grid-column:span 3;text-align:left;border-radius:11px;padding:13px 12px;min-height:74px;display:flex;flex-direction:column;justify-content:center}
+ .chip.mock{grid-column:span 2;padding-inline:10px}
+ .chip b,.chip b.phone-name{display:block;letter-spacing:-.4px;font-size:16px;line-height:1.35}
+ .chip b.normal-name{display:none}
+ .chip span{font-size:14px;line-height:1.45;justify-content:space-between;gap:0;margin-top:4px}
+ .chip.mock b{font-size:15px}
+ .chip svg.ico{display:block;width:18px;height:18px}
+ .chip.mock svg.ico{display:none}
+ .chip[aria-current=true]{outline-offset:2px;outline-color:#ccd4ff}
+ .chip:hover{transform:none}
+ .nav{z-index:8}
+ .tools{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,.92fr);gap:8px;padding-block:10px}
+ .tools>*{height:48px;font-size:15px;border-radius:12px}
+ .tools button{padding:0 7px}
+ .tools .drop:first-child{grid-row:1;grid-column:1}
+ .tools select{font-size:15px;letter-spacing:-.32px;padding:0 24px 0 10px}
+ .drop svg.ico{right:5px;width:20px;height:20px}
+ .mobile-tools{display:flex;grid-column:2;grid-row:1;position:relative;color:var(--blue);background:var(--light);border-color:transparent}
+ .mobile-tools[aria-expanded=true]{background:var(--blue);color:white}
+ .mobile-tools.active:after{content:'';position:absolute;top:4px;right:4px;width:9px;height:9px;background:#e87610;border:2px solid white;border-radius:50%}
+ .tools .dark{grid-row:1;grid-column:3;font-size:14px;letter-spacing:-.25px;padding:0 2px}
+ .tools .drop svg.ico{width:20px;height:20px}
+ .tools svg.ico,.pin svg.ico,.float svg.ico{width:23px;height:23px}
+ .tools:not(.show-tools) .search,.tools:not(.show-tools) .drop:nth-child(2),.tools:not(.show-tools) #saved,.tools:not(.show-tools) #print{display:none}
+ .tools .search{grid-column:1/-1;grid-row:2;padding-inline:13px}
+ .tools .search input{font-size:16px}
+ .tools .drop:nth-child(2){grid-row:3;grid-column:1}
+ .tools #saved{grid-row:3;grid-column:3;gap:7px}
+ .tools .saveLabel{display:inline}
+ .tools #print{grid-row:3;grid-column:2}
+ .basics{margin-top:16px;border-radius:12px}
+ .basics summary{display:grid;grid-template-columns:23px 1fr;padding:12px;gap:2px 9px;font-size:16px}
+ .basics summary span{font-size:14px;grid-column:2}
+ .basics summary svg.ico,.sol summary svg.ico{width:22px;height:22px}
+ .paper{padding-top:37px}
+ .ph{padding:32px 13px 16px}
+ .ph h2{font-size:23px;line-height:1.25;text-wrap:balance}
+ .tag{top:-16px;left:10px;font-size:13px;padding:5px 10px}
+ .scan{right:9px;top:-23px;min-height:46px;gap:6px;font-size:14px;border-radius:22px;padding-inline:12px}
+ .scan svg.ico{width:20px;height:20px}
+ .psub{font-size:16px;line-height:1.5;margin:8px 0 14px}
+ .pmeta{font-size:14px;flex-direction:column;align-items:flex-start;gap:4px;text-align:left}
+ .pins{text-align:left;font-size:14px;margin-top:8px}
+ .jumps{display:grid;grid-template-columns:repeat(auto-fit,minmax(46px,1fr));gap:7px;margin:14px 0 18px}
+ .jumps span:first-child{display:block;grid-column:1/-1;font-size:14px;font-weight:600}
+ .jumps .sep{display:none}
+ .jumps a{min-height:46px;display:flex;align-items:center;justify-content:center;padding:4px;font-size:15px;border-radius:10px;background:#f2f4fb}
+ .jumps a[aria-current=true]{background:var(--blue);color:#fff}
+ .qt{grid-template-columns:minmax(0,1fr) auto auto;line-height:1.6}
+ .qt>*{padding:10px 13px}
+ .qn,.qm,.qc{font-size:15px;background:#f7f8fc;display:flex;align-items:center;min-height:46px}
+ .qn{justify-content:flex-start;color:var(--blue);font-size:16px}
+ .qm small{display:inline;font-size:14px;margin-left:5px}
+ .qt .qx{font-size:17px;grid-column:1/-1;grid-row:2;border-left:none!important;border-top:1px solid var(--ink);padding:14px}
+ .sol summary{padding:11px 56px 11px 12px;gap:6px;min-height:60px;font-size:17px}
+ .topic{font-size:13px;line-height:1.4;padding:4px 8px;margin-left:3px}
+ .pin{top:6px;right:5px;width:48px;height:48px}
+ .sb{padding:0 14px 16px}
+ .sb p{margin-bottom:12px}.sb h4{font-size:17px}
+ .eq,.result{font-size:16px;padding:11px 12px;line-height:1.75}
+ .eq>div+div{margin-top:9px}
+ .bn{font-size:18px;line-height:1.75;padding:12px 13px}
+ .bn b{display:block;font-size:17px;margin:0 0 4px}
+ .tablebox table{font-size:15px;overflow-wrap:normal}.tablebox th,.tablebox td{padding:8px;min-width:90px}
+ figure{margin:10px 0 15px;padding:10px 5px}
+ .diagram{min-height:48px}
+ figcaption{font-size:14px;line-height:1.55;margin:8px}
+ .diagram:after{content:'Tap to enlarge';display:block;margin:9px auto 2px;font-size:13px;font-weight:600;color:var(--blue)}
+ .float.seen.reading:not(:focus){display:none}
+ .float{width:46px;height:46px;right:10px;bottom:calc(14px + env(safe-area-inset-bottom))}
+ .endnav{flex-wrap:wrap;gap:5px}
+ .endnav a{font-size:14px;min-height:46px;padding:6px 2px}
+ #clear{min-height:46px;padding-inline:4px}
+ #status{padding-top:6px}
+ footer,aside{font-size:15px}
+ footer summary{padding:12px 0}
+ dialog{width:97%;max-width:97%;max-height:calc(96dvh / var(--reading-scale,1));border-radius:14px}
+ .modalbar{gap:5px;padding:7px}
+ .modalbar strong{font-size:14px;line-height:1.3;overflow-wrap:anywhere}
+ .modalbar button{min-width:44px;height:46px;padding:0 6px;font-size:20px}
+ .modalbar #reset{font-size:15px}
+ .viewport{padding:7px;max-height:calc(96dvh / var(--reading-scale,1) - 80px)}
+ .big{margin:auto}
+}
+@media screen and (max-width:365px){
+ .wrap{padding-inline:11px}.hero h1{font-size:32px}
+ .chip{padding-inline:9px}.chip b.phone-name{font-size:15px}.chip.mock{padding-inline:8px}
+ .tools{gap:6px;grid-template-columns:minmax(0,1fr) 46px minmax(0,.93fr)}
+ .tools select,.tools .dark{font-size:13px}.tools select{padding-inline:6px 18px}.drop svg.ico{width:17px;right:2px}
+ .topic{font-size:12px}.sb,.qt .qx{padding-inline:11px}
+ .jumps{grid-template-columns:repeat(5,1fr)}
+}
+@media screen and (max-height:500px) and (max-width:950px){.nav:has(.show-tools){position:relative}}
+
 </style></head>
-<body id="home"><header class="top"><div class="wrap hero"><div class="kicker"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 3 5 3 2 4V20Q7 18 12 21Q17 18 22 20V4Q17 2 12 6V21"/></svg> DIU · CSE215 <i></i> Electronic Devices and Circuits</div><h1>EDC final solution book</h1><p>47 solved parts from four finals, plus three full mock papers. Each answer includes a short explanation in Bangla.</p><svg class="scope" viewBox="0 0 260 128" fill="none" aria-hidden="true"><defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" stroke="#8c98ff" opacity=".44"/></pattern></defs><rect x="1" y="1" width="256" height="126" fill="url(#grid)"/><path d="M0 62H258M129 0V126" stroke="#a6baff" opacity=".6"/><path d="M0 80.75L2 77.34L4 73.70L6 69.90L8 65.98L10 62.00L12 58.02L14 54.10L16 50.30L18 46.66L20 43.25L22 40.12L24 37.30L26 34.84L28 32.78L30 31.14L32 29.96L34 29.24L36 29.00L38 29.24L40 29.96L42 31.14L44 32.78L46 34.84L48 37.30L50 40.12L52 43.25L54 46.66L56 50.30L58 54.10L60 58.02L62 62.00L64 65.98L66 69.90L68 73.70L70 77.34L72 80.75L74 83.88L76 86.70L78 89.16L80 91.22L82 92.86L84 94.04L86 94.76L88 95.00L90 94.76L92 94.04L94 92.86L96 91.22L98 89.16L100 86.70L102 83.88L104 80.75L106 77.34L108 73.70L110 69.90L112 65.98L114 62.00L116 58.02L118 54.10L120 50.30L122 46.66L124 43.25L126 40.12L128 37.30L130 34.84L132 32.78L134 31.14L136 29.96L138 29.24L140 29.00L142 29.24L144 29.96L146 31.14L148 32.78L150 34.84L152 37.30L154 40.12L156 43.25L158 46.66L160 50.30L162 54.10L164 58.02L166 62.00L168 65.98L170 69.90L172 73.70L174 77.34L176 80.75L178 83.88L180 86.70L182 89.16L184 91.22L186 92.86L188 94.04L190 94.76L192 95.00L194 94.76L196 94.04L198 92.86L200 91.22L202 89.16L204 86.70L206 83.88L208 80.75L210 77.34L212 73.70L214 69.90L216 65.98L218 62.00L220 58.02L222 54.10L224 50.30L226 46.66L228 43.25L230 40.12L232 37.30L234 34.84L236 32.78L238 31.14L240 29.96L242 29.24L244 29.00L246 29.24L248 29.96L250 31.14L252 32.78L254 34.84L256 37.30" stroke="#dce7ff" stroke-width="2.5"/><circle cx="36" cy="29" r="4.5" fill="#ffdb93"/><circle cx="140" cy="29" r="4.5" fill="#ffdb93"/></svg><div class="chips"><a href="#s26" class="chip past" data-go="s26"><b>Summer ’26</b><span>11 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#f25" class="chip past" data-go="f25"><b>Fall ’25</b><span>12 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#s25" class="chip past" data-go="s25"><b>Summer ’25</b><span>12 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#f24" class="chip past" data-go="f24"><b>Fall ’24</b><span>12 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#m1" class="chip mock" data-go="m1"><b>Mock 1</b><span>11 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#m2" class="chip mock" data-go="m2"><b>Mock 2</b><span>12 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#m3" class="chip mock" data-go="m3"><b>Mock 3</b><span>11 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a></div></div></header>
-<nav class="nav" aria-label="Study controls"><div class="wrap tools"><label class="drop"><select id="paper" aria-label="Select paper"><option value="s26">Summer 2026</option><option value="f25">Fall 2025</option><option value="s25">Summer 2025</option><option value="f24">Fall 2024</option><option value="m1">Mock 1</option><option value="m2">Mock 2</option><option value="m3">Mock 3</option><option value="all">All papers</option></select><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9L12 15L18 9"/></svg></label><label class="drop"><select id="topic" aria-label="Filter by topic"><option value="">All topics</option><option value="Amplifiers">Amplifiers</option><option value="BJT bias">BJT bias</option><option value="Feedback">Feedback</option><option value="FET & CMOS">FET & CMOS</option><option value="Oscillators">Oscillators</option><option value="Op-amps">Op-amps</option></select><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9L12 15L18 9"/></svg></label><label class="search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17L22 22M18.5 10.5A8 8 0 1 1 2.5 10.5A8 8 0 1 1 18.5 10.5"/></svg><input type="search" id="find" aria-label="Search all papers" placeholder="Search all papers"></label><button id="saved" aria-pressed="false" aria-label="Saved questions" title="Saved questions"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4Q5 2 7 2H17Q19 2 19 4V22L12 17L5 22Z"/></svg><span class="saveLabel">Saved</span></button><button id="print" title="Print this selection" aria-label="Print this selection"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3H18V8M6 17H3V8H21V17H18M6 14H18V22H6ZM17 11H18"/></svg></button><button id="toggle" class="dark">Hide solutions</button></div></nav>
+<body id="home"><header class="top"><div class="wrap hero"><div class="kicker"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 3 5 3 2 4V20Q7 18 12 21Q17 18 22 20V4Q17 2 12 6V21"/></svg> DIU · CSE215 <i></i><span class="course">Electronic Devices and Circuits</span></div><h1>EDC final solution book</h1><p>47 solved parts from four finals, plus three full mock papers. Each answer includes a short explanation in Bangla.</p><svg class="scope" viewBox="0 0 260 128" fill="none" aria-hidden="true"><defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0H16" stroke="#8c98ff" opacity=".44"/></pattern></defs><rect x="1" y="1" width="256" height="126" fill="url(#grid)"/><path d="M0 62H258M129 0V126" stroke="#a6baff" opacity=".6"/><path d="M0 80.75L2 77.34L4 73.70L6 69.90L8 65.98L10 62.00L12 58.02L14 54.10L16 50.30L18 46.66L20 43.25L22 40.12L24 37.30L26 34.84L28 32.78L30 31.14L32 29.96L34 29.24L36 29.00L38 29.24L40 29.96L42 31.14L44 32.78L46 34.84L48 37.30L50 40.12L52 43.25L54 46.66L56 50.30L58 54.10L60 58.02L62 62.00L64 65.98L66 69.90L68 73.70L70 77.34L72 80.75L74 83.88L76 86.70L78 89.16L80 91.22L82 92.86L84 94.04L86 94.76L88 95.00L90 94.76L92 94.04L94 92.86L96 91.22L98 89.16L100 86.70L102 83.88L104 80.75L106 77.34L108 73.70L110 69.90L112 65.98L114 62.00L116 58.02L118 54.10L120 50.30L122 46.66L124 43.25L126 40.12L128 37.30L130 34.84L132 32.78L134 31.14L136 29.96L138 29.24L140 29.00L142 29.24L144 29.96L146 31.14L148 32.78L150 34.84L152 37.30L154 40.12L156 43.25L158 46.66L160 50.30L162 54.10L164 58.02L166 62.00L168 65.98L170 69.90L172 73.70L174 77.34L176 80.75L178 83.88L180 86.70L182 89.16L184 91.22L186 92.86L188 94.04L190 94.76L192 95.00L194 94.76L196 94.04L198 92.86L200 91.22L202 89.16L204 86.70L206 83.88L208 80.75L210 77.34L212 73.70L214 69.90L216 65.98L218 62.00L220 58.02L222 54.10L224 50.30L226 46.66L228 43.25L230 40.12L232 37.30L234 34.84L236 32.78L238 31.14L240 29.96L242 29.24L244 29.00L246 29.24L248 29.96L250 31.14L252 32.78L254 34.84L256 37.30" stroke="#dce7ff" stroke-width="2.5"/><circle cx="36" cy="29" r="4.5" fill="#ffdb93"/><circle cx="140" cy="29" r="4.5" fill="#ffdb93"/></svg><div class="chips"><a href="#s26" class="chip past" data-go="s26"><b>Summer ’26</b><span>11 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#f25" class="chip past" data-go="f25"><b>Fall ’25</b><span>12 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#s25" class="chip past" data-go="s25"><b>Summer ’25</b><span>12 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#f24" class="chip past" data-go="f24"><b>Fall ’24</b><span>12 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#m1" class="chip mock" data-go="m1"><b>Mock 1</b><span>11 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#m2" class="chip mock" data-go="m2"><b>Mock 2</b><span>12 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a><a href="#m3" class="chip mock" data-go="m3"><b>Mock 3</b><span>11 parts <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18"/></svg></span></a></div></div></header>
+<nav class="nav" aria-label="Study controls"><div class="wrap tools"><label class="drop"><select id="paper" aria-label="Select paper"><option value="s26">Summer 2026</option><option value="f25">Fall 2025</option><option value="s25">Summer 2025</option><option value="f24">Fall 2024</option><option value="m1">Mock 1</option><option value="m2">Mock 2</option><option value="m3">Mock 3</option><option value="all">All papers</option></select><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9L12 15L18 9"/></svg></label><label class="drop"><select id="topic" aria-label="Filter by topic"><option value="">All topics</option><option value="Amplifiers">Amplifiers</option><option value="BJT bias">BJT bias</option><option value="Feedback">Feedback</option><option value="FET & CMOS">FET & CMOS</option><option value="Oscillators">Oscillators</option><option value="Op-amps">Op-amps</option></select><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9L12 15L18 9"/></svg></label><button type="button" class="mobile-tools" aria-label="Search, topics, bookmarks and print" title="Search and study tools" aria-expanded="false" aria-controls="find topic saved print"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.25"/><path d="M16 16L21 21"/></svg></button><label class="search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17L22 22M18.5 10.5A8 8 0 1 1 2.5 10.5A8 8 0 1 1 18.5 10.5"/></svg><input type="search" id="find" aria-label="Search all papers" placeholder="Search all papers"></label><button id="saved" aria-pressed="false" aria-label="Saved questions" title="Saved questions"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4Q5 2 7 2H17Q19 2 19 4V22L12 17L5 22Z"/></svg><span class="saveLabel">Saved</span></button><button id="print" title="Print this selection" aria-label="Print this selection"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3H18V8M6 17H3V8H21V17H18M6 14H18V22H6ZM17 11H18"/></svg></button><button id="toggle" class="dark">Hide solutions</button></div></nav>
 <main class="wrap" id="book"><details class="basics"><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9L12 15L18 9"/></svg> Circuit basics <span>Ohm’s law, KCL, KVL, VDR &amp; Thévenin</span></summary><div class="sb"><h4>1 · Read the circuit</h4><p>A <b>node</b> is a set of points joined by ideal wire. All ground symbols share the 0 V reference. Voltage is a difference, so V<sub>CE</sub> = V<sub>C</sub> − V<sub>E</sub>. Conventional current through a resistor flows from higher to lower potential. An open circuit carries no current. An ideal short has zero voltage across it.</p><div class="eq"><div>Ohm’s law gives I = V/R. For example, 9 V across 3 kΩ gives 3 mA.</div><div>Power absorbed by the resistor is P = VI = 9 × 3 = 27 mW.</div></div><p>Use V with kΩ to get mA. For oscillator calculations, convert to standard units first. The prefixes k, M, m, µ, n and p mean 10³, 10⁶, 10⁻³, 10⁻⁶, 10⁻⁹ and 10⁻¹² respectively.</p><h4>2 · Voltage division and Thévenin’s theorem</h4><figure><button type="button" class="diagram" aria-label="Enlarge diagram" style="max-width:614px"><svg viewBox="0 0 548 246" role="img" aria-label="Both circuits give 3 V at X with the same 6 kΩ load. Disconnect the load and X rises to 4 V." xmlns="http://www.w3.org/2000/svg" stroke-linecap="round" stroke-linejoin="round"><text x="126" y="21" text-anchor="middle" fill="#1d2bd8" font-size="16" font-weight="600">Loaded divider</text><text x="405" y="21" text-anchor="middle" fill="#1d2bd8" font-size="16" font-weight="600">Thévenin equivalent</text><path d="M270 22L270 227" stroke="#dfe2ec" stroke-width="1.5" stroke-dasharray="none" fill="none"/><text x="89" y="54" text-anchor="middle" fill="#1d2bd8" font-size="15" font-weight="600">+12 V</text><path d="M89.0 60.0L89.0 77.5L83.0 82.5L95.0 87.5L83.0 92.5L95.0 97.5L83.0 102.5L95.0 107.5L83.0 112.5L89.0 117.5L89.0 135.0" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="72" y="102.5" text-anchor="end" fill="#172035" font-size="15" font-weight="600">6 kΩ</text><path d="M89.0 135.0L89.0 153.0L83.0 158.0L95.0 163.0L83.0 168.0L95.0 173.0L83.0 178.0L95.0 183.0L83.0 188.0L89.0 193.0L89.0 211.0" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="72" y="178.0" text-anchor="end" fill="#172035" font-size="15" font-weight="600">3 kΩ</text><circle cx="89" cy="135" r="3.6" stroke="#172035" stroke-width="1.7" fill="#172035"/><path d="M78.0 211L100.0 211" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M81.6 215L96.4 215" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M85.2 219L92.8 219" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M89 135L187 135" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="142" y="122" text-anchor="middle" fill="#08764d" font-size="15" font-weight="600">X</text><path d="M187.0 135.0L187.0 153.0L181.0 158.0L193.0 163.0L181.0 168.0L193.0 173.0L181.0 178.0L193.0 183.0L181.0 188.0L187.0 193.0L187.0 211.0" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="204" y="178.0" text-anchor="start" fill="#172035" font-size="15" font-weight="600">6 kΩ</text><path d="M176.0 211L198.0 211" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M179.6 215L194.4 215" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M183.2 219L190.8 219" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="203" y="151" text-anchor="start" fill="#526079" font-size="12" font-weight="600">Load</text><circle cx="334" cy="172" r="22" stroke="#172035" stroke-width="1.7" fill="white"/><text x="334" y="168" text-anchor="middle" fill="#1d2bd8" font-size="16" font-weight="600">+</text><text x="334" y="189" text-anchor="middle" fill="#1d2bd8" font-size="16" font-weight="600">−</text><text x="304" y="177" text-anchor="end" fill="#172035" font-size="14" font-weight="600">4 V</text><path d="M334 150L334 100" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M334.0 100.0L381.5 100.0L386.5 106.0L391.5 94.0L396.5 106.0L401.5 94.0L406.5 106.0L411.5 94.0L416.5 106.0L421.5 100.0L469.0 100.0" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="401.5" y="86" text-anchor="middle" fill="#172035" font-size="15" font-weight="600">2 kΩ</text><circle cx="469" cy="100" r="3.6" stroke="#172035" stroke-width="1.7" fill="#172035"/><text x="469" y="84" text-anchor="middle" fill="#08764d" font-size="15" font-weight="600">X</text><path d="M469 100L469 135" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M469.0 135.0L469.0 153.0L463.0 158.0L475.0 163.0L463.0 168.0L475.0 173.0L463.0 178.0L475.0 183.0L463.0 188.0L469.0 193.0L469.0 211.0" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="486" y="178.0" text-anchor="start" fill="#172035" font-size="15" font-weight="600">6 kΩ</text><path d="M458.0 211L480.0 211" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M461.6 215L476.4 215" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M465.2 219L472.8 219" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="485" y="151" text-anchor="start" fill="#526079" font-size="12" font-weight="600">Load</text><path d="M334 194L334 211" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M323.0 211L345.0 211" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M326.6 215L341.4 215" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M330.2 219L337.8 219" stroke="#172035" stroke-width="2" stroke-dasharray="none" fill="none"/></svg></button><figcaption>Both circuits give 3 V at X with the same 6 kΩ load. Disconnect the load and X rises to 4 V.</figcaption></figure><p><b>First remove the load.</b> The two resistors on the left now carry the same current. Series resistances add, so the current is 12/(6 + 3) = 1.333 mA. The voltage at X equals the drop across the lower 3 kΩ resistor. This is the voltage divider rule (VDR).</p><div class="eq"><div>V<sub>TH</sub> = V<sub>s</sub> × R₂/(R₁ + R₂) = 12 × 3/(6 + 3) = 4 V.</div></div><p><b>Find the resistance seen from X to ground.</b> Keep the load disconnected. Replace the independent ideal voltage source with a short. Both resistors now share both endpoints, so they are in parallel. In circuits with an independent current source, open it when finding the resistance.</p><div class="eq"><div>R<sub>TH</sub> = R₁ ∥ R₂ = R₁R₂/(R₁ + R₂) = 6 × 3/9 = 2 kΩ.</div></div><p><b>Reconnect the load.</b> The rest of the circuit behaves like a 4 V source in series with 2 kΩ. The new divider includes the load.</p><div class="eq"><div>V at X = 4 × 6/(2 + 6) = 3 V. The load current is 3/6 = 0.5 mA.</div></div><p>You can check this in the original drawing. The lower 3 kΩ and the 6 kΩ load combine to give 2 kΩ. Then 12 × 2/(6 + 2) = 3 V. A transistor base can also draw current and lower the divider voltage.</p><h4>3 · Check the same answer with Kirchhoff’s laws</h4><p><b>KCL, the current law.</b> At a node, total current entering equals total current leaving. At X the current from the upper resistor splits into two paths.</p><div class="eq"><div>(12 − 3)/6 = 3/3 + 3/6 &nbsp; → &nbsp; 1.5 mA = 1 mA + 0.5 mA.</div></div><p><b>KVL, the voltage law.</b> Around a closed loop, signed voltage changes sum to zero. Start at ground and go up through the supply, then down through the upper and lower resistors.</p><div class="eq"><div>+12 − (1.5 × 6) − (1 × 3) = 12 − 9 − 3 = 0 V.</div></div><p><b>Current division.</b> For two parallel resistors, the current through one branch equals the total current times the other resistance divided by their sum. The 6 kΩ load gets 1.5 × 3/(3 + 6) = 0.5 mA.</p><h4>4 · Apply the rules to exam questions</h4><p><b>Transistor bias.</b> KCL gives I<sub>E</sub> = I<sub>C</sub> + I<sub>B</sub>. In forward-active operation, I<sub>C</sub> = βI<sub>B</sub>. The collector loop gives V<sub>CE</sub> = V<sub>CC</sub> − I<sub>C</sub> R<sub>C</sub> − I<sub>E</sub> R<sub>E</sub>. If β is given, use the Thévenin base loop to include loading. If β is missing, state the small-base-current approximation.</p><p><b>Capacitors and inductors.</b> At steady DC, treat an ideal capacitor as an open circuit and an ideal inductor as a short. For a sinusoid of frequency f, X<sub>C</sub> = 1/(2πfC) and X<sub>L</sub> = 2πf<sub>L</sub>. Higher frequency reduces capacitive reactance. That is why a large bypass capacitor can carry the AC signal while leaving DC bias unchanged.</p><p><b>Decibels.</b> Power gain in dB is 10 log₁₀(P<sub>o</sub>/P<sub>i</sub>). Voltage gain in dB is 20 log₁₀|V<sub>o</sub>/V<sub>i</sub>|. A voltage gain of 100 is 40 dB. A power gain of 100 is 20 dB.</p><p>Try <a href="#s26-3b">Summer 2026 3(b)</a> for VDR, <a href="#s26-3d">3(d)</a> for Thévenin and KVL, then <a href="#m1-3c">Mock 1 3(c)</a> for KCL.</p><div class="bn" lang="bn"><b>মনে রাখো</b>নোডে কারেন্টের হিসাব করতে KCL, আর বদ্ধ লুপে ভোল্টেজের হিসাব করতে KVL ব্যবহার করো। লোড লাগালে নিচের রোধের সঙ্গে লোডটি সমান্তরালে বসে। তাই লোড ছাড়া ৪ V পেলেও লোড লাগালে এখানে ৩ V পাওয়া যায়।</div></div></details><div id="status" hidden><span role="status" id="count"></span><button id="clear">Clear filters</button></div><div id="nothing" class="empty" hidden></div><section class="paper past" id="s26" data-name="Summer 2026"><div class="ph"><span class="tag">Past paper</span><button class="scan" data-scan="s26"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2H14L20 8V22H5ZM14 2V8H20M9 12H16M9 16H16"/></svg> Original paper</button><h2>Daffodil International University</h2><div class="psub">Final Examination, Summer 2026 · Electronic Devices and Circuits</div><div class="pmeta"><span>CSE215 · Level 2 · Term 2 · Batch 68</span><span>2 hours &nbsp; · &nbsp; 40 marks</span></div><p class="pins">Answer all three questions. Write the parts of each question in sequence.</p></div><div class="jumps"><span>Jump to</span><a href="#s26-1a" data-jump="s26-1a">1(a)</a><a href="#s26-1b" data-jump="s26-1b">1(b)</a><a href="#s26-1c" data-jump="s26-1c">1(c)</a><a href="#s26-1d" data-jump="s26-1d">1(d)</a><a href="#s26-1e" data-jump="s26-1e">1(e)</a><span class="sep"></span><a href="#s26-2a" data-jump="s26-2a">2(a)</a><a href="#s26-2b" data-jump="s26-2b">2(b)</a><span class="sep"></span><a href="#s26-3a" data-jump="s26-3a">3(a)</a><a href="#s26-3b" data-jump="s26-3b">3(b)</a><a href="#s26-3c" data-jump="s26-3c">3(c)</a><a href="#s26-3d" data-jump="s26-3d">3(d)</a></div><article class="q" id="s26-1a" data-topic="Amplifiers" data-marks="2"><div class="qt"><a href="#s26-1a" class="qn" aria-label="Question 1(a)">1(a)</a><div class="qx">Draw the block diagram of a multistage amplifier.</div><div class="qm">2<small>marks</small></div><div class="qc">CO1</div></div>
   <div class="panel"><details class="sol" open><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9L12 15L18 9"/></svg> Solution <span class="topic">Amplifiers</span></summary><div class="sb"><figure><button type="button" class="diagram" aria-label="Enlarge diagram" style="max-width:708px"><svg viewBox="0 0 632 108" role="img" aria-label="Three cascaded stages. Each output drives the next input." xmlns="http://www.w3.org/2000/svg" stroke-linecap="round" stroke-linejoin="round"><rect x="60" y="17" width="132" height="61" rx="6" fill="#edf0ff" stroke="#1d2bd8" stroke-width="1.6"/><text x="126" y="41" text-anchor="middle" fill="#1d2bd8" font-size="16" font-weight="600">Stage 1</text><text x="126" y="65" text-anchor="middle" fill="#172035" font-size="17" font-weight="600">A₁</text><path d="M192 47L247 47" stroke="#1d2bd8" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M247 47L237.87 42.92L237.87 51.08Z" fill="#1d2bd8"/><text x="219" y="98" text-anchor="middle" fill="#526079" font-size="13" font-weight="600">Coupling</text><rect x="247" y="17" width="132" height="61" rx="6" fill="#edf0ff" stroke="#1d2bd8" stroke-width="1.6"/><text x="313" y="41" text-anchor="middle" fill="#1d2bd8" font-size="16" font-weight="600">Stage 2</text><text x="313" y="65" text-anchor="middle" fill="#172035" font-size="17" font-weight="600">A₂</text><path d="M379 47L434 47" stroke="#1d2bd8" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M434 47L424.87 42.92L424.87 51.08Z" fill="#1d2bd8"/><text x="406" y="98" text-anchor="middle" fill="#526079" font-size="13" font-weight="600">Coupling</text><rect x="434" y="17" width="132" height="61" rx="6" fill="#edf0ff" stroke="#1d2bd8" stroke-width="1.6"/><text x="500" y="41" text-anchor="middle" fill="#1d2bd8" font-size="16" font-weight="600">Stage 3</text><text x="500" y="65" text-anchor="middle" fill="#172035" font-size="17" font-weight="600">A₃</text><path d="M9 47L60 47" stroke="#1d2bd8" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M60 47L50.87 42.92L50.87 51.08Z" fill="#1d2bd8"/><text x="28" y="37" text-anchor="middle" fill="#172035" font-size="15" font-weight="600">Vᵢ</text><path d="M566 47L621 47" stroke="#1d2bd8" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M621 47L611.87 42.92L611.87 51.08Z" fill="#1d2bd8"/><text x="601" y="37" text-anchor="middle" fill="#172035" font-size="15" font-weight="600">Vₒ</text></svg></button><figcaption>Three cascaded stages. Each output drives the next input.</figcaption></figure><p>The output of each stage is coupled to the input of the next stage. For three stages, using the loaded gains,</p><div class="eq"><div>A<sub>v</sub> = V<sub>o</sub>/V<sub>i</sub> = A₁ × A₂ × A₃.</div></div><div class="bn" lang="bn"><b>বাংলায় বুঝি</b>এক ধাপের আউটপুট পরের ধাপের ইনপুট। সাধারণ গেইনগুলো গুণ করতে হয়, আর dB-তে দিলে যোগ করতে হয়।</div></div></details><button class="pin" aria-label="Save Summer 2026 question 1(a)" aria-pressed="false" title="Save for revision"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4Q5 2 7 2H17Q19 2 19 4V22L12 17L5 22Z"/></svg></button></div></article><article class="q" id="s26-1b" data-topic="Feedback" data-marks="2"><div class="qt"><a href="#s26-1b" class="qn" aria-label="Question 1(b)">1(b)</a><div class="qx">Define feedback and state its significance in electronic amplifiers.</div><div class="qm">2<small>marks</small></div><div class="qc">CO1</div></div>
   <div class="panel"><details class="sol" open><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9L12 15L18 9"/></svg> Solution <span class="topic">Feedback</span></summary><div class="sb"><p><b>Feedback</b> is the process of returning a fraction of an amplifier’s output to its input. If the returned signal is V<sub>f</sub>, then V<sub>f</sub> = m<sub>v</sub>V<sub>o</sub>.</p><p><b>Significance.</b> Negative feedback stabilizes gain, reduces distortion and can increase bandwidth. Positive feedback reinforces the signal and is used to sustain oscillations.</p><div class="bn" lang="bn"><b>বাংলায় বুঝি</b>আউটপুটের কিছু অংশ আবার ইনপুটে ফেরানোই ফিডব্যাক। বিয়োগ করলে গেইন স্থিতিশীল হয়, আর যোগ করলে দোলন ধরে রাখা যায়।</div></div></details><button class="pin" aria-label="Save Summer 2026 question 1(b)" aria-pressed="false" title="Save for revision"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4Q5 2 7 2H17Q19 2 19 4V22L12 17L5 22Z"/></svg></button></div></article><article class="q" id="s26-1c" data-topic="BJT bias" data-marks="2"><div class="qt"><a href="#s26-1c" class="qn" aria-label="Question 1(c)">1(c)</a><div class="qx">Define faithful amplification and state the conditions required to achieve it.</div><div class="qm">2<small>marks</small></div><div class="qc">CO1</div></div>
@@ -197,6 +306,7 @@ function jump(e){if(e)e.scrollIntoView({block:'start'})}
 function filtered(){return !!(tp.value||query.value.trim()||filteringSaved)}
 function updateButton(){toggle.textContent=ds.some(d=>d.open&&!d.closest('.q').hidden&&!d.closest('.paper').hidden)?'Hide solutions':'Show solutions'}
 function render(){
+ if(typeof refreshMobile==='function') refreshMobile();
  const terms=normalize(query.value).split(' ').filter(Boolean);let total=0,marks=0;
  for(let p of papers){let count=0,allowed=pp.value==='all'||pp.value===p.id;
  for(let q of p.querySelectorAll('.q')){
@@ -219,6 +329,7 @@ function go(key,target,move=true){
  if(move)jump(target||book)
 }
 function route(first=false){
+ if(typeof updateMobileJump==='function')updateMobileJump();
  let id=location.hash.slice(1);let el=document.getElementById(id);
  if(id==='home'){if(first)go('s26',null,false);window.scrollTo(0,0);return}
  if(!id||(!el&&id!=='all')){go('s26',null,false);return}
@@ -227,7 +338,7 @@ function route(first=false){
 }
 function navigate(key){if(location.hash==='#'+key)route();else location.hash=key}
 window.addEventListener('hashchange',()=>route());document.addEventListener('click',e=>{
- const link=e.target.closest('a[href^="#"]');if(link){e.preventDefault();navigate(link.hash.slice(1));return}
+ const link=e.target.closest('a[href^="#"]');if(link){closeMobileTools();e.preventDefault();navigate(link.hash.slice(1));return}
  const pin=e.target.closest('.pin');if(pin){const q=pin.closest('.q');ids.has(q.id)?ids.delete(q.id):ids.add(q.id);try{localStorage.setItem('edc215.revision.v1',JSON.stringify([...ids]))}catch{storeOK=false}paint(q);if(filteringSaved)render();return}
  const pic=e.target.closest('.diagram'),scan=e.target.closest('.scan');
  if(pic||scan){
@@ -240,13 +351,69 @@ window.addEventListener('hashchange',()=>route());document.addEventListener('cli
 function setZoom(x){zoom=Math.max(1,Math.min(x,4));big.style.width=100*zoom+'%';$('#minus').disabled=zoom===1;$('#plus').disabled=zoom===4}
 $('#plus').onclick=()=>setZoom(zoom+.5);$('#minus').onclick=()=>setZoom(zoom-.5);$('#reset').onclick=()=>setZoom(1);
 $('#close').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};dialog.onclose=()=>big.replaceChildren();
-pp.onchange=()=>{const k=pp.value;if(filtered()){render();jump(book)}else navigate(k)};
+pp.onchange=()=>{closeMobileTools();const k=pp.value;if(filtered()){render();jump(book)}else navigate(k)};
 function filter(){$('.basics').open=false;if(filtered()){if($('#status').hidden)pp.value='all'}else pp.value=lastPaper;render();jump(book)}
 tp.onchange=filter;query.oninput=filter;saved.onclick=()=>{filteringSaved=!filteringSaved;filter()};
-$('#clear').onclick=()=>go(lastPaper);$('#print').onclick=()=>window.print();
-toggle.onclick=()=>{const want=toggle.textContent==='Show solutions';for(let d of ds)if(!d.closest('.q').hidden&&!d.closest('.paper').hidden)d.open=want;updateButton();jump(book)};
+$('#clear').onclick=()=>{closeMobileTools();go(lastPaper)};$('#print').onclick=()=>window.print();
+toggle.onclick=()=>{closeMobileTools();const want=toggle.textContent==='Show solutions';for(let d of ds)if(!d.closest('.q').hidden&&!d.closest('.paper').hidden)d.open=want;updateButton();jump(book)};
 for(let d of ds)d.ontoggle=updateButton;
 window.addEventListener('scroll',()=>$('.float').classList.toggle('seen',scrollY>620),{passive:true});
+// Phone controls. Native viewport scaling and pinch zoom remain available.
+const mobileButton=$('.mobile-tools'),studyTools=$('.tools'),root=document.documentElement,bar=$('.nav');
+const mobileStyle=document.getElementById('phone-styles'),defaultMedia=mobileStyle.media;
+const paperTitles=$$('.chip.past b').map(el=>[el,el.textContent,document.getElementById(el.closest('a').dataset.go).dataset.name]);
+const findIcon=mobileButton.innerHTML;
+function setBarOffset(){
+ if(mobileButton.getClientRects().length)root.style.setProperty('--bar-height',Math.ceil(bar.getBoundingClientRect().height+10)+'px');
+ else root.style.removeProperty('--bar-height');
+}
+function phoneLayout(){
+ const w=root.clientWidth, touch=navigator.maxTouchPoints>0||matchMedia('(any-pointer:coarse)').matches||/Android|iPhone|iPod/i.test(navigator.userAgent);
+ const tallScreen=screen.height/Math.max(screen.width,1)>1.58;
+ const narrowDevice=screen.width<=540||tallScreen||innerHeight/w>1.58;
+ const widePhone=touch&&w>600&&w<=1180&&narrowDevice&&(screen.height>=screen.width||innerHeight>w*1.58);
+ const mode=widePhone?'screen':defaultMedia;
+ if(mobileStyle.media!==mode)mobileStyle.media=mode;
+ if(widePhone)root.style.setProperty('--reading-scale',String(w/Math.min(460,Math.max(388,screen.width<=540?screen.width:410))));
+ else root.style.removeProperty('--reading-scale');
+ const compact=!!mobileButton.getClientRects().length;
+ for(const [el,short,full] of paperTitles){let label=compact?full:short;if(el.textContent!==label)el.textContent=label}
+ if(!compact)closeMobileTools();
+ setBarOffset()
+}
+let readY=window.scrollY;
+window.addEventListener('scroll',()=>{
+ const y=window.scrollY;
+ if(Math.abs(y-readY)>12){
+  $('.float').classList.toggle('reading',y>readY);
+  readY=y
+ }
+},{passive:true});
+function changeTools(show){
+ studyTools.classList.toggle('show-tools',show);
+ mobileButton.setAttribute('aria-expanded',String(show));
+ mobileButton.setAttribute('aria-label',show?'Close study tools':'Search, topics, bookmarks and print');
+ mobileButton.innerHTML=show?'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg>':findIcon;
+ setBarOffset()
+}
+function closeMobileTools(){if(studyTools.classList.contains('show-tools'))changeTools(false)}
+function refreshMobile(){mobileButton.classList.toggle('active',filtered())}
+function updateMobileJump(){
+ document.querySelectorAll('.jumps a[aria-current]').forEach(a=>a.removeAttribute('aria-current'));
+ const id=location.hash.slice(1),a=$$('.jumps a').find(a=>a.dataset.jump===id);
+ if(a)a.setAttribute('aria-current','true')
+}
+mobileButton.onclick=()=>changeTools(!studyTools.classList.contains('show-tools'));
+studyTools.addEventListener('keydown',e=>{
+ if(!studyTools.classList.contains('show-tools'))return;
+ if(e.key==='Escape'||(e.key==='Enter'&&e.target===query)){
+  e.preventDefault();closeMobileTools();mobileButton.focus({preventScroll:true});jump(book)
+ }
+});
+window.addEventListener('resize',phoneLayout,{passive:true});
+if('ResizeObserver' in window)new ResizeObserver(setBarOffset).observe(bar);
+phoneLayout();
+
 route(true);
 </script><script type="text/plain" id="font-licenses">Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
 
